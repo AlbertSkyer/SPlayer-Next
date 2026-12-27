@@ -276,6 +276,8 @@ const onContextMenuSelect = (key: string): void => {
 };
 
 const activeKey = computed(() => {
+  // 发现音乐
+  if (route.path.startsWith("/discover")) return "/discover";
   // 媒体源
   if (route.path.startsWith("/streaming")) return "/streaming";
   if (route.path.startsWith("/collection/streaming/")) return "/streaming";

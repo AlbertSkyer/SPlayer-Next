@@ -23,6 +23,33 @@ const router = createRouter({
           component: () => import("@/pages/Home.vue"),
         },
         {
+          path: "discover",
+          component: () => import("@/pages/Discover/Index.vue"),
+          redirect: "/discover/playlists",
+          children: [
+            {
+              path: "playlists",
+              name: "discover-playlists",
+              component: () => import("@/pages/Discover/Playlists.vue"),
+            },
+            {
+              path: "toplists",
+              name: "discover-toplists",
+              component: () => import("@/pages/Discover/Toplists.vue"),
+            },
+            {
+              path: "artists",
+              name: "discover-artists",
+              component: () => import("@/pages/Discover/Artists.vue"),
+            },
+            {
+              path: "new",
+              name: "discover-new",
+              component: () => import("@/pages/Discover/New.vue"),
+            },
+          ],
+        },
+        {
           path: "library",
           name: "library",
           component: () => import("@/pages/Library.vue"),

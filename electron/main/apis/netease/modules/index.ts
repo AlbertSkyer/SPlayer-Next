@@ -68,6 +68,13 @@ import personalized from "./personalized";
 import recommend_resource from "./recommend_resource";
 import top_artists from "./top_artists";
 import album_new from "./album_new";
+import playlist_catlist from "./playlist_catlist";
+import playlist_highquality_tags from "./playlist_highquality_tags";
+import top_playlist from "./top_playlist";
+import top_playlist_highquality from "./top_playlist_highquality";
+import toplist_detail from "./toplist_detail";
+import artist_list from "./artist_list";
+import top_song from "./top_song";
 
 import playlist_detail from "./playlist_detail";
 import playlist_create from "./playlist_create";
@@ -160,6 +167,13 @@ export const modules: Record<string, NeteaseModule> = {
   recommend_resource,
   top_artists,
   album_new,
+  playlist_catlist,
+  playlist_highquality_tags,
+  top_playlist,
+  top_playlist_highquality,
+  toplist_detail,
+  artist_list,
+  top_song,
 
   playlist_detail,
   playlist_create,

@@ -230,6 +230,7 @@
   },
   "nav": {
     "home": "首页",
+    "discover": "发现音乐",
     "library": "音乐库",
     "liked": "我喜欢的音乐",
     "history": "播放历史",
@@ -408,6 +409,46 @@
         "title": "听听你喜欢的音乐吧~",
         "subtitle": "你收藏的全部音乐 · {count} 首"
       }
+    }
+  },
+  "discover": {
+    "refresh": "刷新",
+    "empty": "暂无内容",
+    "loadFailed": "加载失败，请稍后重试",
+    "tabs": {
+      "playlists": "歌单广场",
+      "toplists": "排行榜",
+      "artists": "歌手",
+      "new": "最新音乐"
+    },
+    "playlists": {
+      "all": "全部歌单",
+      "categoryTitle": "歌单分类",
+      "recommended": "推荐",
+      "highQuality": "精品"
+    },
+    "toplists": {
+      "official": "官方榜",
+      "selected": "精选榜"
+    },
+    "artists": {
+      "hot": "热门",
+      "typeAll": "全部类型",
+      "male": "男歌手",
+      "female": "女歌手",
+      "band": "乐队组合"
+    },
+    "new": {
+      "albums": "新碟上架",
+      "songs": "新歌速递"
+    },
+    "area": {
+      "all": "全部",
+      "zh": "华语",
+      "ea": "欧美",
+      "jp": "日本",
+      "kr": "韩国",
+      "other": "其他"
     }
   },
   "login": {

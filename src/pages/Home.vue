@@ -11,8 +11,10 @@ import { useHomeDiscover } from "@/composables/home/useHomeDiscover";
 import { useFloatingPlayerBar } from "@/composables/useFloatingPlayerBar";
 import { navigateToPlaylist, navigateToArtist, navigateToAlbum } from "@/utils/navigate";
 import * as player from "@/core/player";
+import IconLucideChevronRight from "~icons/lucide/chevron-right";
 
 const { t } = useI18n();
+const router = useRouter();
 const { isFloatingBar } = useFloatingPlayerBar();
 
 /** 头部 */
@@ -231,9 +233,15 @@ const openAlbum = (item: CoverItem): void => {
       </section>
       <!-- 推荐歌单 / 专属歌单 -->
       <section v-if="recommendPlaylists.length > 0" class="flex flex-col gap-3">
-        <div>
-          <h3 class="text-lg font-semibold text-on-surface">{{ recommendTitle }}</h3>
-          <p class="mt-0.5 text-xs text-on-surface-variant/50">{{ recommendSubtitle }}</p>
+        <div class="flex items-end justify-between gap-4">
+          <div>
+            <h3 class="text-lg font-semibold text-on-surface">{{ recommendTitle }}</h3>
+            <p class="mt-0.5 text-xs text-on-surface-variant/50">{{ recommendSubtitle }}</p>
+          </div>
+          <SButton variant="text" size="small" @click="router.push('/discover/playlists')">
+            <span>{{ t("common.more") }}</span>
+            <IconLucideChevronRight class="size-4" />
+          </SButton>
         </div>
         <CoverList :items="recommendPlaylists" :virtual="false" :gap="16" @click="openPlaylist" />
       </section>
@@ -247,9 +255,17 @@ const openAlbum = (item: CoverItem): void => {
       </section>
       <!-- 歌手推荐 -->
       <section v-if="artists.length > 0" class="flex flex-col gap-3">
-        <div>
-          <h3 class="text-lg font-semibold text-on-surface">{{ t("home.artists.title") }}</h3>
-          <p class="mt-0.5 text-xs text-on-surface-variant/50">{{ t("home.artists.subtitle") }}</p>
+        <div class="flex items-end justify-between gap-4">
+          <div>
+            <h3 class="text-lg font-semibold text-on-surface">{{ t("home.artists.title") }}</h3>
+            <p class="mt-0.5 text-xs text-on-surface-variant/50">
+              {{ t("home.artists.subtitle") }}
+            </p>
+          </div>
+          <SButton variant="text" size="small" @click="router.push('/discover/artists')">
+            <span>{{ t("common.more") }}</span>
+            <IconLucideChevronRight class="size-4" />
+          </SButton>
         </div>
         <CoverList
           :items="artists"
@@ -262,9 +278,15 @@ const openAlbum = (item: CoverItem): void => {
       </section>
       <!-- 新碟上架 -->
       <section v-if="newAlbums.length > 0" class="flex flex-col gap-3">
-        <div>
-          <h3 class="text-lg font-semibold text-on-surface">{{ t("home.albums.title") }}</h3>
-          <p class="mt-0.5 text-xs text-on-surface-variant/50">{{ t("home.albums.subtitle") }}</p>
+        <div class="flex items-end justify-between gap-4">
+          <div>
+            <h3 class="text-lg font-semibold text-on-surface">{{ t("home.albums.title") }}</h3>
+            <p class="mt-0.5 text-xs text-on-surface-variant/50">{{ t("home.albums.subtitle") }}</p>
+          </div>
+          <SButton variant="text" size="small" @click="router.push('/discover/new')">
+            <span>{{ t("common.more") }}</span>
+            <IconLucideChevronRight class="size-4" />
+          </SButton>
         </div>
         <CoverList :items="newAlbums" :virtual="false" :gap="16" @click="openAlbum" />
       </section>

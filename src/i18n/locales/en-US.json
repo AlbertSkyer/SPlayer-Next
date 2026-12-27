@@ -230,6 +230,7 @@
   },
   "nav": {
     "home": "Home",
+    "discover": "Discover",
     "library": "Library",
     "liked": "Liked Songs",
     "history": "Play History",
@@ -408,6 +409,46 @@
         "title": "Revisit your favorites~",
         "subtitle": "All your liked music · {count} tracks"
       }
+    }
+  },
+  "discover": {
+    "refresh": "Refresh",
+    "empty": "Nothing here yet",
+    "loadFailed": "Failed to load, please try again",
+    "tabs": {
+      "playlists": "Playlists",
+      "toplists": "Charts",
+      "artists": "Artists",
+      "new": "New Music"
+    },
+    "playlists": {
+      "all": "All Playlists",
+      "categoryTitle": "Playlist Categories",
+      "recommended": "Recommended",
+      "highQuality": "High Quality"
+    },
+    "toplists": {
+      "official": "Official Charts",
+      "selected": "Featured Charts"
+    },
+    "artists": {
+      "hot": "Hot",
+      "typeAll": "All Types",
+      "male": "Male",
+      "female": "Female",
+      "band": "Band / Group"
+    },
+    "new": {
+      "albums": "New Albums",
+      "songs": "New Songs"
+    },
+    "area": {
+      "all": "All",
+      "zh": "Mandarin",
+      "ea": "Western",
+      "jp": "Japanese",
+      "kr": "Korean",
+      "other": "Other"
     }
   },
   "login": {

@@ -8,7 +8,12 @@ import { createOption } from "../core/option";
 import type { NeteaseModule } from "../core/types";
 
 const albumNew: NeteaseModule = (query, request) => {
-  const data = { area: "ALL", offset: 0, total: true, limit: query.limit ?? 30 };
+  const data = {
+    area: query.area ?? query.cat ?? "ALL",
+    offset: query.offset ?? 0,
+    total: true,
+    limit: query.limit ?? 30,
+  };
   return request("/api/album/new", data, createOption(query, "weapi"));
 };
 

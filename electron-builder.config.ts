@@ -215,7 +215,7 @@ const config: Configuration = {
   },
   publish: {
     provider: "github",
-    owner: "SPlayer-Dev",
+    owner: "AlbertSkyer",
     repo: "SPlayer-Next",
     channel: updateChannel,
   },
